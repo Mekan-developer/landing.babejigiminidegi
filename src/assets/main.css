@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+
+/*
+ * Единое место для цветов, шрифтов и радиусов.
+ * Палитра взята из логотипа (розовый и голубой). Тема только светлая: фон всегда белый.
+ */
+:root {
+  color-scheme: light;
+
+  --c-bg: #fffcfd;
+  --c-surface: #ffffff;
+  --c-surface-2: #fdf3f7;
+  --c-ink: #2a1b24;
+  --c-muted: #6c5763;
+  --c-line: #f3e1e9;
+
+  --c-primary: #d60b5c;
+  --c-primary-hover: #b3084c;
+  --c-primary-soft: #ffe6f0;
+  --c-on-primary: #ffffff;
+
+  --c-success: #2b7a4b;
+  --c-success-soft: #e2f3e8;
+  --c-danger: #b3261e;
+  --c-danger-soft: #fde8e6;
+  --c-warning: #86560a;
+  --c-warning-soft: #fff0d3;
+  --c-info: #0b68b8;
+  --c-info-soft: #e3f4fd;
+
+  --shadow-soft: 0 1px 2px rgb(110 20 66 / 0.05), 0 8px 24px -8px rgb(110 20 66 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(110 20 66 / 0.06), 0 16px 40px -12px rgb(110 20 66 / 0.2);
+}
+
+@theme inline {
+  --font-sans:
+    ui-rounded, 'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-display: ui-serif, 'New York', Georgia, Cambria, 'Times New Roman', serif;
+
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-2: var(--c-surface-2);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-primary-soft: var(--c-primary-soft);
+  --color-on-primary: var(--c-on-primary);
+  --color-success: var(--c-success);
+  --color-success-soft: var(--c-success-soft);
+  --color-danger: var(--c-danger);
+  --color-danger-soft: var(--c-danger-soft);
+  --color-warning: var(--c-warning);
+  --color-warning-soft: var(--c-warning-soft);
+  --color-info: var(--c-info);
+  --color-info-soft: var(--c-info-soft);
+
+  --radius-card: 1.5rem;
+  --radius-control: 1rem;
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-lift: var(--shadow-lift);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  #app {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* 16px и больше: Safari на iPhone не увеличивает масштаб при фокусе на поле */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  button,
+  [role='button'],
+  a {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--c-primary);
+    outline-offset: 3px;
+    border-radius: 0.5rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+}
+
+/* Отступы под вырезы и «домашний индикатор» iPhone */
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility px-safe {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@utility animate-rise {
+  animation: rise-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

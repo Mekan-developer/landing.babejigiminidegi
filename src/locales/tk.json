@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "description": "Balam Care abunalygy: telefon belgiňiz bilen giriň, tarifi töläň ýa-da promokody ulanyň. Abunalyk belgiňize baglydyr we derrew elýeterli bolýar.",
+    "home": { "title": "Abunalyk" },
+    "login": { "title": "Girmek" },
+    "plans": { "title": "Tarifler" },
+    "promo": { "title": "Promokod" },
+    "result": { "title": "Töleg netijesi" },
+    "notFound": { "title": "Sahypa tapylmady" }
+  },
+  "common": {
+    "retry": "Gaýtadan synanyşmak",
+    "back": "Yza",
+    "cancel": "Ýatyr",
+    "close": "Ýapmak",
+    "loading": "Ýüklenýär…",
+    "days": "{n} gün",
+    "skipToContent": "Esasy mazmuna geçmek",
+    "language": "Dil"
+  },
+  "header": {
+    "login": "Girmek",
+    "logout": "Çykmak",
+    "menuLabel": "Hasap",
+    "subscription": {
+      "active": "Abunalyk işjeň",
+      "expired": "Abunalyk gutardy",
+      "deactivated": "Abunalyk ýok",
+      "unknown": "Abunalyk barlanýar"
+    }
+  },
+  "dates": {
+    "months": [
+      "ýanwar",
+      "fewral",
+      "mart",
+      "aprel",
+      "maý",
+      "iýun",
+      "iýul",
+      "awgust",
+      "sentýabr",
+      "oktýabr",
+      "noýabr",
+      "dekabr"
+    ]
+  },
+  "errors": {
+    "title": "Bir zat nädogry boldy",
+    "network": "Serwer bilen baglanyşyk ýok. Internetiňizi barlap, gaýtadan synanyşyň.",
+    "timeout": "Serwer gaty uzak jogap berýär. Gaýtadan synanyşyň.",
+    "rateLimited": "Synanyşyk gaty köp. Biraz garaşyp, gaýtadan synanyşyň.",
+    "server": "Hyzmat wagtlaýyn elýeterli däl. Birazdan gaýtadan synanyşyň.",
+    "notFound": "Hiç zat tapylmady.",
+    "generic": "Amaly ýerine ýetirip bolmady. Gaýtadan synanyşyň."
+  },
+  "landing": {
+    "hero": {
+      "badge": "Balam Care abunalygy",
+      "title": "Balam Care abunalygy birnäçe minutda",
+      "subtitle": "Telefon belgiňiz bilen giriň, tarifi töläň ýa-da promokody giriziň. Abunalyk belgiňize baglydyr we derrew işjeň bolýar.",
+      "ctaGuest": "Girmek / Abuna satyn almak",
+      "ctaAuthed": "Abuna satyn almak",
+      "ctaPromo": "Meniň promokodym bar",
+      "note": "Töleg bankyň howpsuz sahypasynda geçirilýär"
+    },
+    "stepsTitle": "Bu nähili işleýär",
+    "stepLabel": "{n}-nji ädim",
+    "steps": {
+      "login": {
+        "title": "Belgiňiz bilen giriň",
+        "text": "Telefon belgiňizi we SMS arkaly gelen kody giriziň. Aýratyn hasap açmak gerek däl."
+      },
+      "pay": {
+        "title": "Töläň ýa-da promokod giriziň",
+        "text": "Tarifi saýlaň we bankyň sahypasynda töläň ýa-da promokody ulanyň."
+      },
+      "open": {
+        "title": "Balam Care-ni açyň",
+        "text": "Programma gaýdyp, şol bir belgi bilen giriň. Abunalyk eýýäm işjeň."
+      }
+    },
+    "plansPreview": {
+      "title": "Tarifler",
+      "subtitle": "Size laýyk möhleti saýlaň.",
+      "guestTitle": "Tarifler we bahalar",
+      "guestText": "Telefon belgiňiz bilen giriň, biz elýeterli tarifleri we bahalary görkezeris.",
+      "cta": "Ähli tarifleri görmek",
+      "guestCta": "Girip, tarifi saýlamak",
+      "error": "Tarifleri ýüklemek başartmady.",
+      "empty": "Tarifler entek elýeterli däl."
+    },
+    "faq": {
+      "title": "Ýygy-ýygydan soralýan soraglar",
+      "q1": {
+        "q": "Abunalyk meniň belgim bilen nähili baglanyşykly?",
+        "a": "Abunalyk telefon belgisine baglydyr. Balam Care-e şol bir belgi bilen girseňiz, abunalyk derrew elýeterli bolýar."
+      },
+      "q2": {
+        "q": "Nähili töleg usullary bar?",
+        "a": "Töleg bankyň howpsuz sahypasynda bank kartasy bilen geçirilýär. Kartyňyzyň maglumatlary biziň saýtymyzda girizilmeýär we saklanmaýar."
+      },
+      "q3": {
+        "q": "Meniň promokodym bar. Näme etmeli?",
+        "a": "Belgiňiz bilen giriň, «Promokod» bölümini açyň, kody giriziň we «Ulanmak» düwmesine basyň. Abunalyk günleri derrew goşular."
+      },
+      "q4": {
+        "q": "Töledim, ýöne abunalyk peýda bolmady",
+        "a": "Käwagt bank tassyklamak üçin birnäçe minut sarp edýär. Biraz garaşyp, netije sahypasyny täzeläň. Abunalyk peýda bolmasa, goldaw bilen habarlaşyň: aragatnaşyk maglumatlary sahypanyň aşagynda."
+      }
+    }
+  },
+  "footer": {
+    "contacts": "Aragatnaşyk",
+    "support": "Goldaw",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "email": "E-poçta",
+    "social": "Sosial ulgamlar",
+    "legal": "Resminamalar",
+    "offer": "Köpçülik oferta",
+    "privacy": "Gizlinlik syýasaty",
+    "rights": "© {year} {brand}. Ähli hukuklar goralan."
+  },
+  "auth": {
+    "title": "Belgi bilen girmek",
+    "subtitlePhone": "Biz tassyklaýjy kody SMS arkaly ibereris. Belgiňiz ulgamda ýok bolsa, ol awtomatiki hasaba alnar.",
+    "subtitleCode": "{phone} belgisine iberilen SMS-däki kody giriziň.",
+    "phoneLabel": "Telefon belgisi",
+    "phoneHint": "Diňe Türkmenistanyň belgisi, 8 sifr",
+    "sendCode": "Kody almak",
+    "codeLabel": "SMS-däki kod",
+    "verifying": "Kod barlanýar…",
+    "resend": "Gaýtadan ibermek",
+    "resendIn": "{n} sek. soň gaýtadan ibermek",
+    "changeNumber": "Belgini üýtgetmek",
+    "manualDelivery": "SMS iberilmedi. Goldaw bilen habarlaşyň: operator kody aýdar.",
+    "manualTitle": "SMS iberilmedi",
+    "errors": {
+      "phoneInvalid": "Dogry belgi giriziň: 6 ýa-da 7 bilen başlanýan 8 sifr."
+    }
+  },
+  "plans": {
+    "title": "Tarifi saýlaň",
+    "subtitle": "Töleg bankyň howpsuz sahypasynda geçirilýär.",
+    "loadFailed": "Tarifleri ýüklemek başartmady",
+    "emptyTitle": "Tarifler entek elýeterli däl",
+    "emptyText": "Soňrak gelip görüň ýa-da promokody ulanyň.",
+    "choose": "Saýlamak",
+    "duration": "Möhleti: {days}",
+    "bestValue": "Amatly",
+    "havePromo": "Meniň promokodym bar",
+    "confirm": {
+      "title": "Tölegi tassyklaň",
+      "text": "«{name}» tarifi: {price}, möhleti {days}. Töleg üçin bankyň sahypasyna geçersiňiz.",
+      "pay": "{price} tölemek",
+      "redirecting": "Tölege geçilýär…",
+      "failedTitle": "Tölegi başlamak başartmady"
+    },
+    "bank": {
+      "label": "Haýsy bankyň kartasy bilen töleýärsiňiz?",
+      "mpi": {
+        "name": "Beýleki banklaryň kartlary",
+        "hint": "Döwlet töleg ulgamy arkaly"
+      },
+      "rysgal": {
+        "name": "Rysgal bank",
+        "hint": "Rysgal bankyň kartasy"
+      },
+      "senagat": {
+        "name": "Senagat bank",
+        "hint": "Senagat bankyň kartasy"
+      }
+    }
+  },
+  "promo": {
+    "title": "Promokod",
+    "subtitle": "Kody giriziň. Ilki biz ony barlarys, soň ulanyp bilersiňiz.",
+    "label": "Promokod",
+    "hint": "{max} belgä çenli, harp ýazuwy möhüm däl",
+    "check": "Barlamak",
+    "apply": "Ulanmak",
+    "validTitle": "Promokod dogry",
+    "validDays": "Abunalyk {days} uzalar.",
+    "validNoDays": "Promokody ulanyp bolýar.",
+    "invalidTitle": "Promokod ýaramaýar",
+    "invalidFallback": "Promokod nädogry ýa-da eýýäm ulanylan.",
+    "successTitle": "Promokod ulanyldy",
+    "buyInstead": "Tarifi saýlamak"
+  },
+  "subscription": {
+    "activeTitle": "Abunalyk {date} çenli işjeň",
+    "returnHint": "Balam Care programmasyna gaýdyp, şol bir belgi bilen giriň: abunalyk eýýäm elýeterli.",
+    "phoneLine": "Belgi: {phone}",
+    "currentActive": "Abunalyk {date} çenli işjeň. Täze töleg ýa-da promokod ony uzaldar.",
+    "currentExpired": "Abunalyk {date} gutardy.",
+    "currentNone": "Entek abunalyk ýok."
+  },
+  "result": {
+    "checkingTitle": "Töleg barlanýar…",
+    "checkingText": "Birnäçe sekunt gerek. Sahypany ýapmaň.",
+    "successTitle": "Töleg üstünlikli geçdi",
+    "failedTitle": "Töleg geçmedi",
+    "failedText": "Pul çykarylan bolsa, bank ony kartyňyza gaýtarar. Soraglar bolsa, goldaw bilen habarlaşyň.",
+    "reasons": {
+      "no_order_id": "Bank sargyt belgisini ibermedi.",
+      "server_error": "Bankyň jogabyny işlemek başartmady."
+    },
+    "pendingTitle": "Töleg işlenýär",
+    "pendingText": "Bank tölegi henizem tassyklaýar. Birnäçe minut gerek bolup biler. Birazdan «Gaýtadan barlamak» düwmesine basyň.",
+    "checkAgain": "Gaýtadan barlamak",
+    "errorTitle": "Tölegi barlamak başartmady",
+    "noPaymentTitle": "Töleg barada maglumat ýok",
+    "noPaymentText": "Sahypanyň salgysy doly däl. Abunalyk tölegini geçiren bolsaňyz, baş sahypany açyp, abunalygyň ýagdaýyny barlaň.",
+    "tryAgain": "Gaýtadan synanyşmak",
+    "toPlans": "Tarifleri görmek",
+    "toHome": "Baş sahypa"
+  },
+  "notFound": {
+    "title": "Sahypa tapylmady",
+    "text": "Beýle sahypa ýok ýa-da başga ýere göçürilen.",
+    "home": "Baş sahypa"
+  },
+  "fatal": {
+    "title": "Sahypa ýüklenmedi",
+    "text": "Ýalňyşlyk ýüze çykdy. Sahypany täzeläň ýa-da baş sahypa dolanyň.",
+    "reload": "Sahypany täzelemek"
+  }
+}
